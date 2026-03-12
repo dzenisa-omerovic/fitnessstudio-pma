@@ -1,0 +1,25 @@
+{
+  "object": {
+    "pins": [
+      {
+        "package": "SDWebImage",
+        "repositoryURL": "https://github.com/SDWebImage/SDWebImage.git",
+        "state": {
+          "branch": null,
+          "revision": "36e484b317522667a4b2de9b50daaa01dfa30809",
+          "version": "5.18.0"
+        }
+      },
+      {
+        "package": "SDWebImageSwiftUI",
+        "repositoryURL": "https://github.com/SDWebImage/SDWebImageSwiftUI.git",
+        "state": {
+          "branch": null,
+          "revision": "2221b4fde496a2df854069c432c6d53ec0bc9d59",
+          "version": "2.2.0"
+        }
+      }
+    ]
+  },
+  "version": 1
+}
